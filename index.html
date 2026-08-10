@@ -1,11 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LDCU iFound — Reuniting the Licean Community</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+
+<div class="app">
+  <div class="card">
+
+    <!-- ===================== LEFT BRAND PANEL ===================== -->
+    <section class="brand-panel" aria-hidden="false">
+      <div class="brand-logo">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M3 7l9 5 9-5M12 22V12" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <h1 class="brand-title">LDCU iFound</h1>
+      </div>
+      <p class="brand-tagline">Reuniting the Licean Community.</p>
+
+      <!-- Login features -->
+      <ul class="feature-list" id="features-login">
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="1.8"/><path d="M21 21l-4.3-4.3" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          Find lost items quickly
+        </li>
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="3.5" stroke="#fff" stroke-width="1.8"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          Connect with the community
+        </li>
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l7 4v6c0 5-3.4 8.4-7 10-3.6-1.6-7-5-7-10V6l7-4z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </span>
+          Secure and trusted platform
+        </li>
+      </ul>
+
+      <!-- Signup features -->
+      <ul class="feature-list" id="features-signup" style="display:none;">
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="8.5" cy="7" r="3.5" stroke="#fff" stroke-width="1.8"/><path d="M20 8v6M23 11h-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          Join the community
+        </li>
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="10" width="16" height="10" rx="2" stroke="#fff" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="#fff" stroke-width="1.8"/></svg>
+          </span>
+          Secure registration
+        </li>
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </span>
+          Quick and easy setup
+        </li>
+      </ul>
+
+      <!-- Forgot password features -->
+      <ul class="feature-list" id="features-forgot" style="display:none;">
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="11" width="14" height="9" rx="2" stroke="#fff" stroke-width="1.8"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="#fff" stroke-width="1.8"/></svg>
+          </span>
+          Secure password recovery
+        </li>
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#fff" stroke-width="1.8"/><path d="M3 7l9 6 9-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          Email verification
+        </li>
+        <li class="feature-item">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </span>
+          Quick recovery process
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================== RIGHT FORM PANEL ===================== -->
+    <section class="form-panel">
+      <div class="form-inner">
+
+        <!-- ---------- LOGIN VIEW ---------- -->
+        <div class="view active" id="view-login">
+          <div class="form-header">
+            <span class="logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 7l9 5 9-5M12 22V12" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <h2 class="form-title">Welcome Back</h2>
+          </div>
+          <p class="form-subtitle">Log in to your account</p>
+
+          <form id="loginForm" novalidate>
+            <div class="field">
+              <label for="login-email">Email Address</label>
+              <div class="input-wrap">
+                <input type="email" id="login-email" name="email" placeholder="yourname@liceo.edu.ph" autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="field has-suffix">
+              <label for="login-password">Password</label>
+              <div class="input-wrap">
+                <input type="password" id="login-password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+                <button type="button" class="toggle-visibility" data-target="login-password" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="row-between">
+              <label class="checkbox-wrap">
+                <input type="checkbox" name="remember">
+                Remember me
+              </label>
+              <button type="button" class="link-btn" data-goto="forgot">Forgot Password?</button>
+            </div>
+
+            <button type="submit" class="btn-primary">Log In</button>
+          </form>
+
+          <p class="bottom-text">Don't have an account? <button type="button" class="link-btn" data-goto="signup">Sign Up</button></p>
+        </div>
+
+        <!-- ---------- SIGN UP VIEW ---------- -->
+        <div class="view" id="view-signup">
+          <div class="form-header">
+            <span class="logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 7l9 5 9-5M12 22V12" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <h2 class="form-title">Create Account</h2>
+          </div>
+          <p class="form-subtitle">Sign up to get started</p>
+
+          <form id="signupForm" novalidate>
+            <div class="field">
+              <label id="role-label">I am a</label>
+              <div class="role-toggle" role="group" aria-labelledby="role-label">
+                <button type="button" class="role-btn active" data-role="student" aria-pressed="true">Student</button>
+                <button type="button" class="role-btn" data-role="teacher" aria-pressed="false">Teacher</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="signup-id">ID Number</label>
+              <input type="text" id="signup-id" name="idNumber" placeholder="e.g., 2023-0000" required>
+            </div>
+
+            <div class="field">
+              <label for="signup-name">Full Name</label>
+              <input type="text" id="signup-name" name="fullName" placeholder="Enter your full name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="signup-department">Department</label>
+              <select id="signup-department" name="department" required>
+                <option value="" disabled selected>Select your department</option>
+                <option value="cs">College of Computer Studies</option>
+                <option value="engineering">College of Engineering</option>
+                <option value="business">College of Business Administration</option>
+                <option value="education">College of Education</option>
+                <option value="arts">College of Arts and Sciences</option>
+                <option value="nursing">College of Nursing</option>
+              </select>
+            </div>
+
+            <div class="field has-prefix-suffix">
+              <label for="signup-email">Email Address</label>
+              <div class="email-domain-wrap">
+                <input type="text" id="signup-email" name="emailLocal" placeholder="yourname" autocomplete="off" required>
+                <span class="email-domain-suffix">@liceo.edu.ph</span>
+              </div>
+              <p class="field-hint">Use your official Liceo email address</p>
+            </div>
+
+            <div class="field has-suffix">
+              <label for="signup-password">Password</label>
+              <div class="input-wrap">
+                <input type="password" id="signup-password" name="password" placeholder="Create a password" autocomplete="new-password" required>
+                <button type="button" class="toggle-visibility" data-target="signup-password" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="field has-suffix">
+              <label for="signup-confirm">Confirm Password</label>
+              <div class="input-wrap">
+                <input type="password" id="signup-confirm" name="confirmPassword" placeholder="Confirm your password" autocomplete="new-password" required>
+                <button type="button" class="toggle-visibility" data-target="signup-confirm" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary">Sign Up</button>
+          </form>
+
+          <p class="bottom-text">Already have an account? <button type="button" class="link-btn" data-goto="login">Log In</button></p>
+        </div>
+
+        <!-- ---------- FORGOT PASSWORD VIEW ---------- -->
+        <div class="view" id="view-forgot">
+          <button type="button" class="back-link" data-goto="login">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Back to Login
+          </button>
+
+          <div class="form-header">
+            <span class="logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 7l9 5 9-5M12 22V12" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <h2 class="form-title">Forgot Password?</h2>
+          </div>
+          <p class="form-subtitle">Don't worry, we'll help you reset it</p>
+
+          <div class="info-box">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p>Enter your registered email address and we'll send you instructions to reset your password.</p>
+          </div>
+
+          <form id="forgotForm" novalidate>
+            <div class="field">
+              <label for="forgot-email">Email Address</label>
+              <input type="email" id="forgot-email" name="email" placeholder="yourname@liceo.edu.ph" autocomplete="email" required>
+              <p class="field-hint">Make sure to use your registered Liceo email address</p>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Reset Instructions</button>
+          </form>
+
+          <p class="bottom-text">Remember your password? <button type="button" class="link-btn" data-goto="login">Log In</button></p>
+        </div>
+
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
